@@ -1,0 +1,26 @@
+services:
+  tor:
+    image: osminogin/tor-simple:latest
+    container_name: searxng-tor-proxy
+    ports:
+      - "127.0.0.1:9050:9050"
+    restart: unless-stopped
+
+  searxng:
+    image: searxng/searxng:latest
+    container_name: searxng
+    depends_on:
+      - tor
+    ports:
+      - "8080:8080"
+    volumes:
+      - ./searxng-config:/etc/searxng:rw
+    environment:
+      - SEARXNG_BASE_URL=http://localhost:8080
+    cap_drop:
+      - ALL
+    cap_add:
+      - CHOWN
+      - SETGID
+      - SETUID
+    restart: unless-stopped

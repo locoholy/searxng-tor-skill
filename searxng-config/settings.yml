@@ -1,0 +1,18 @@
+use_default_settings: true
+
+search:
+  formats:
+    - html
+    - json
+
+server:
+  secret_key: "searxng-tor-skill-local-dev-secret"
+  limiter: false
+  image_proxy: false
+
+outgoing:
+  using_tor_proxy: true
+  proxies:
+    all://:
+      - socks5h://tor:9050
+  extra_proxy_timeout: 10

@@ -1,0 +1,4 @@
+#!/usr/bin/env sh
+# Runs search.js through torsocks --isolate for Tor transport.
+# Each invocation gets its own Tor circuit (IsolatePID).
+TRANSPORT_MODE=torsocks exec torsocks --isolate node "$(dirname "$0")/../search.js" "$@"

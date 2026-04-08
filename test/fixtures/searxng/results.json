@@ -1,0 +1,16 @@
+[
+  {
+    "title": "Ethereum - Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Ethereum",
+    "snippet": "Ethereum is a decentralized blockchain platform.",
+    "engine": "google",
+    "category": "general"
+  },
+  {
+    "title": "Ethereum.org",
+    "url": "https://ethereum.org",
+    "snippet": "The official home of Ethereum.",
+    "engine": "bing",
+    "category": "general"
+  }
+]
